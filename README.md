@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Upper Bounds `sat*(n, N+) <= 11 * sqrt(n - 3) + 200 * (n - 3)^(1/4) + 10` (`limsup <= 11`) and `15.5 * sqrt(n - 3) + 10` in Lean 4
 
 Standalone, zero-Mathlib, zero-`Std` Lean `4.37.1` formalizations tightening the induced poset saturation number `sat*(n, N+)` for all `n >= 12`, improving the general-`n` constant in Theorem 3 of Maria-Romina Ivan and Sean Jaffe, *"The Bounded-Linear Dichotomy in Poset Saturation is False"* (`arXiv:2612.44961v1`, Dec 28, 2026) from `300` down to:
